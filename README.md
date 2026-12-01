@@ -27,3 +27,10 @@ pip install -r requirements.txt
 python scripts/seed_demo.py
 python main.py
 ```
+
+## Ejemplo de uso
+1. Ejecuta `python scripts/seed_demo.py` para cargar vehículos de ejemplo, una suscripción mensual vigente, estadías finalizadas (por minuto y diaria) y una estadía activa.
+2. Ejecuta `python main.py` para abrir la interfaz gráfica.
+3. En **Vehículos y Mensuales**, registra un nuevo vehículo con patente única o contrata una suscripción de 30 días.
+4. En **Ingresos y Salidas**, registra el ingreso de un vehículo en modalidad `MINUTO`, `DIARIA` o `MENSUAL`, y al egresar calcula y registra el pago correspondiente.
+5. En **Historial y Reportes**, consulta la recaudación por rango de fechas, el desglose por modalidad y el historial de pagos.
